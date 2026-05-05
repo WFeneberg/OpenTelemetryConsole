@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenTelemetryConsole", "OpenTelemetryConsole\OpenTelemetryConsole.csproj", "{643F05B2-F2FA-4F04-8E43-5F8E28916ABF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{643F05B2-F2FA-4F04-8E43-5F8E28916ABF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{643F05B2-F2FA-4F04-8E43-5F8E28916ABF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{643F05B2-F2FA-4F04-8E43-5F8E28916ABF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{643F05B2-F2FA-4F04-8E43-5F8E28916ABF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
